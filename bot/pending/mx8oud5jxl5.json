@@ -22,5 +22,7 @@
    "replace": "'hero': 'media/tg-20261204-105407-8se7.jpg',"
   }
  ],
- "status": "pending"
+ "status": "published",
+ "published_at": "2026-12-04T07:55:13.856Z",
+ "commit": "2cf13c37860f6249a47ecfe6e0384e0220680e9c"
 }
